@@ -1,45 +1,34 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#0d1019" />
+<html lang="en" data-theme="dark">
 
-    <!-- SEO -->
-    <meta
-      name="description"
-      content="Santhosh Markonda — Full-Stack Developer skilled in React, JavaScript, Node.js, Express.js, and MongoDB. Explore my projects and skills."
-    />
-    <meta
-      name="keywords"
-      content="Santhosh Markonda, Full Stack Developer, MERN Stack Developer, React Developer, JavaScript Developer"
-    />
-    <meta name="author" content="Santhosh Markonda" />
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description"
+    content="Santhosh Markonda — Full Stack Developer. MERN stack portfolio with projects, skills, and coding activity." />
+  <meta name="theme-color" content="#060913" />
+  <title>Santhosh — Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("sm-theme") || "dark";
+        document.documentElement.setAttribute("data-theme", t);
+        var m = document.querySelector('meta[name="theme-color"]');
+        if (m) m.setAttribute("content", t === "dark" ? "#090D0B" : "#F5F8F6");
+      } catch (e) { }
+    })();
+  </script>
+</head>
 
-    <!-- Open Graph -->
-    <meta property="og:title" content="Santhosh Markonda | Full-Stack Developer" />
-    <meta
-      property="og:description"
-      content="Explore my portfolio, projects, technical skills, and experience as a Full-Stack Developer."
-    />
-    <meta property="og:type" content="website" />
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
 
-    <title>Santhosh Markonda | Full-Stack Developer</title>
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" href="/favicon.png" />
-  </head>
-
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
 </html>
